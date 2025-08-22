@@ -1,2 +1,0 @@
-# ThirdRepos
-#yada yada yada
