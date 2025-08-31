@@ -6,7 +6,7 @@ using System.Text;
 namespace Ticketing
 {
     public class TicketPrice
-    {
+    {//more pointless comments
         private int section;
         private int quantity;
         private bool discount;
