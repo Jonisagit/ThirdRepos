@@ -8,7 +8,7 @@ using System.Text;
 using System.Windows.Forms;
 
 namespace Ticketing
-{
+{//Just a pointless comment for source control
     public partial class TicketsForm : Form
     {
         TicketPrice mTicketPrice;
